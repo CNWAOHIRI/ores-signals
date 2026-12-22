@@ -1,0 +1,15 @@
+{
+  "name": "ores-signals",
+  "author": "Ores Tech",
+  "description": "Filter RSS items by date and company and remove duplicates.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./signals/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.15"
+  }
+}
