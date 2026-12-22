@@ -1,5 +1,11 @@
 # Ores Tech · Signals
 
+<!-- ores-discovery-v1 -->
+Ores Tech · Filter RSS headlines by company and date and remove duplicate links
+
+**Access** · Node.js module · [Agent instructions](SKILL.md) · [Ores Tech service catalog](https://github.com/CNWAOHIRI/ores-agent-pilot/blob/main/catalog.json)
+
+
 Filter RSS items by date and company and remove duplicates.
 
 ## Local tests
